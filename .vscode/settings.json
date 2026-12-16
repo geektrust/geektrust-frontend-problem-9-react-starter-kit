@@ -9,7 +9,8 @@
     "**/.gitignore": true,
     "**/LICENSE": true,
     "**/.oxlintrc.json": true,
-    "**/vite.config.js": true,
-    "**/plugins/previewPlugin.js": true
+    "**/vite.config.ts": true,
+    "**/plugins/previewPlugin.ts": true,
+    "**/tsconfig.node.json": true
   }
 }

@@ -1,7 +1,8 @@
 import fs from 'fs'
 import path from 'path'
+import type { Plugin } from 'vite'
 
-export default function previewPlugin() {
+export default function previewPlugin(): Plugin {
   return {
     name: 'preview-info',
     configureServer(server) {
@@ -26,7 +27,7 @@ export default function previewPlugin() {
                 fs.writeFileSync(readmePath, readmeContent.replace('{URL}', previewUrl), 'utf8');
               }
           } catch (err) {
-            server.config.logger.error(`  ➜  Failed to update README.md: ${err.message}`);
+            server.config.logger.error(`  ➜  Failed to update README.md: ${(err as Error).message}`);
           }
         }
       };

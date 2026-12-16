@@ -1,6 +1,7 @@
+/// <reference types="vitest/config" />
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import previewPlugin from './plugins/previewPlugin.js'
+import previewPlugin from './plugins/previewPlugin.ts'
 
 export default defineConfig({
   plugins: [

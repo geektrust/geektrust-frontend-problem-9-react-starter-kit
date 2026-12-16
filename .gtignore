@@ -24,6 +24,7 @@ dist-ssr
 
 LICENSE
 .oxlintrc.json
-vite.config.js
+vite.config.ts
 .gitignore
-plugins/previewPlugin.js
+plugins/previewPlugin.ts
+tsconfig.node.json
