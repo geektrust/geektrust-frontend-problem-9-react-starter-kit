@@ -10,8 +10,6 @@
     "**/LICENSE": true,
     "**/.oxlintrc.json": true,
     "**/vite.config.js": true,
-    "**/plugins/previewPlugin.js": true,
-    "**/vitest.config.ts": true,
-    "**/vitest.setup.ts": true
+    "**/plugins/previewPlugin.js": true
   }
 }

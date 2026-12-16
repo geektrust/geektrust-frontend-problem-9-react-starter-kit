@@ -27,5 +27,3 @@ LICENSE
 vite.config.js
 .gitignore
 plugins/previewPlugin.js
-vitest.config.ts
-vitest.setup.ts

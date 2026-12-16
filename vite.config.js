@@ -12,5 +12,10 @@ export default defineConfig({
     hmr: {
       clientPort: 443
     }
+  },
+  test: {
+    environment: 'jsdom',
+    globals: true,
+    setupFiles: ['@testing-library/jest-dom/vitest']
   }
 })
